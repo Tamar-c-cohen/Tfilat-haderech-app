@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- rising sun -->
+    <path
+        android:fillColor="#F5C451"
+        android:pathData="M42,40 A12,12 0 0,1 66,40 Z" />
+    <!-- road -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,80 L76,80 L58,42 L50,42 Z" />
+    <!-- centre dashes -->
+    <path
+        android:fillColor="#1F3A6E"
+        android:pathData="M52.6,72 L55.4,72 L55.2,78 L52.8,78 Z M53,60 L55,60 L54.85,66 L53.15,66 Z M53.35,48 L54.65,48 L54.55,54 L53.45,54 Z" />
+</vector>
